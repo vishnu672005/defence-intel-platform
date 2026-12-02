@@ -1,0 +1,12 @@
+# data (SIPRI raw files are not redistributed; see data/README.md)
+data/*
+!data/README.md
+*.parquet
+*.csv
+app.zip
+# secrets and local files
+.env
+*.pem
+*.csv.bak
+__pycache__/
+.ipynb_checkpoints/
